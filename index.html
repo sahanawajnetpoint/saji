@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sajipatrika - সাহিত্যের দক্ষিণা দুয়ার</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a class="brand" href="index.html">Sajipatrika</a>
+      <span class="tagline">সাহিত্যের দক্ষিণা দুয়ার</span>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="pages/category.html?cat=কবিতা">কবিতা</a>
+      <a href="pages/category.html?cat=গল্প">গল্প</a>
+      <a href="pages/category.html?cat=অণুগল্প">অণুগল্প</a>
+      <a href="pages/category.html?cat=গুচ্ছ কবিতা">গুচ্ছ কবিতা</a>
+      <a href="pages/category.html?cat=অনুবাদ সাহিত্য">অনুবাদ সাহিত্য</a>
+      <a href="pages/category.html?cat=দীর্ঘ কবিতা">দীর্ঘ কবিতা</a>
+      <a href="pages/category.html?cat=ধারাবাহিক উপন্যাস">ধারাবাহিক উপন্যাস</a>
+      <a href="pages/category.html?cat=নিজস্ব কলমে">নিজস্ব কলমে</a>
+      <a href="pages/category.html?cat=প্রবন্ধ">প্রবন্ধ</a>
+      <a href="pages/category.html?cat=প্রাত্যহিক কবিতা">প্রাত্যহিক কবিতা</a>
+      <a href="pages/category.html?cat=বিশেষ রচনা">বিশেষ রচনা</a>
+      <a href="pages/category.html?cat=বুক রিভিউ">বুক রিভিউ</a>
+      <a href="pages/contact.html">যোগাযোগ</a>
+      <a class="premium" href="pages/premium.html">Premium</a>
+      <a class="admin" href="pages/admin.html">Admin Login</a>
+    </nav>
+
+    <div class="nav-right">
+      <button id="themeBtn" class="btn">Dark</button>
+      <button id="mobileBtn" class="btn">Menu</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Next-Level Literature Platform</h1>
+      <p>
+        Sajipatrika – সাহিত্যের দক্ষিণা দুয়ার। কবিতা, গল্প, প্রবন্ধ—
+        আধুনিক ডিজাইন এবং স্মার্ট ফিচার সহ।
+      </p>
+
+      <div class="searchbar">
+        <input id="searchInput" placeholder="কবিতা/গল্প/প্রবন্ধ খুঁজুন..." />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="hero-actions">
+        <a class="cta" href="pages/category.html?cat=কবিতা">কবিতা পড়ুন</a>
+        <a class="cta outline" href="pages/premium.html">Premium PDFs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOME POSTS -->
+  <main class="container">
+    <h2 class="section-title">Latest Posts</h2>
+    <div id="postsGrid" class="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© Sajipatrika - সাহিত্যের দক্ষিণা দুয়ার</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
